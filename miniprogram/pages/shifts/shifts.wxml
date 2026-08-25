@@ -1,0 +1,7 @@
+<view class="card" wx:for="{{shifts}}" wx:key="id">
+  <view class="row">
+    <view class="title">{{item.name}}</view>
+    <view class="muted">{{item.startTime}} – {{item.endTime}}</view>
+  </view>
+</view>
+<view class="btn" bindtap="addShift">新增班次</view>

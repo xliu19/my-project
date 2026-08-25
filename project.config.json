@@ -1,0 +1,12 @@
+{
+  "description": "按排班在企业微信群提醒打卡",
+  "miniprogramRoot": "miniprogram/",
+  "compileType": "miniprogram",
+  "setting": {
+    "es6": true,
+    "minified": true
+  },
+  "appid": "touristappid",
+  "projectname": "shift-punch-reminder",
+  "libVersion": "3.5.5"
+}

@@ -1,0 +1,18 @@
+<view class="card">
+  <view class="title">后台地址</view>
+  <input class="field" placeholder="https://你的服务器" value="{{apiBase}}" bindblur="onApiBase" />
+  <view class="muted">微信小程序不能自己定时发群消息，排班和提醒都由这个后台执行。请把该域名配进 request 合法域名。</view>
+</view>
+<view class="card">
+  <view class="title">企业微信群机器人</view>
+  <view class="muted">个人微信群无法官方 @所有人。把 Webhook 填到网页后台的「设置」里，或在此保存后由服务器发送。</view>
+  <input class="field" placeholder="Webhook URL" value="{{webhook}}" bindblur="onWebhook" />
+</view>
+<view class="btn" bindtap="save">保存</view>
+<view class="btn" bindtap="testSend" style="background:#c2410c;">试发一条</view>
+<view class="card">
+  <view class="title">发送记录</view>
+  <view wx:for="{{logs}}" wx:key="id" class="muted" style="margin-top:8px;">
+    {{item.status}} {{item.shiftName}} {{item.message}}
+  </view>
+</view>
