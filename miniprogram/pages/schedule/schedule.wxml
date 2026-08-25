@@ -1,0 +1,9 @@
+<view class="card" wx:for="{{days}}" wx:key="day" data-day="{{item.day}}" bindtap="editDay">
+  <view class="row">
+    <view class="title">{{item.label}}</view>
+    <view class="muted">{{item.ids.length ? item.ids.length + ' 个班次' : '休息'}}</view>
+  </view>
+  <view>
+    <text class="chip" wx:for="{{item.names}}" wx:for-item="name" wx:key="*this">{{name}}</text>
+  </view>
+</view>

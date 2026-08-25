@@ -1,0 +1,17 @@
+<view class="banner" wx:if="{{nextText}}">{{nextText}}</view>
+<view class="card" wx:for="{{today}}" wx:key="shift.id">
+  <view class="row">
+    <view class="title">{{item.shift.name}}</view>
+    <view class="muted">{{item.status}}</view>
+  </view>
+  <view class="muted">{{item.shift.startTime}} – {{item.shift.endTime}}</view>
+  <view class="muted">上班提醒 {{item.clockIn.fireStamp}}</view>
+  <view class="muted">下班提醒 {{item.clockOut.fireStamp}}</view>
+</view>
+<view class="card" wx:if="{{!today.length}}">今天没有排班，去「排班」里安排。</view>
+<view class="card">
+  <view class="title">接下来</view>
+  <view wx:for="{{upcoming}}" wx:key="key" class="muted" style="margin-top: 8px;">
+    {{item.fireStamp}} {{item.shift.name}} {{item.type === 'clock_in' ? '上班' : '下班'}}
+  </view>
+</view>

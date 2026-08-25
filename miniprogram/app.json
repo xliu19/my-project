@@ -1,0 +1,28 @@
+{
+  "pages": [
+    "pages/today/today",
+    "pages/schedule/schedule",
+    "pages/shifts/shifts",
+    "pages/settings/settings"
+  ],
+  "window": {
+    "navigationBarTitleText": "排班打卡",
+    "navigationBarBackgroundColor": "#12805c",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#efe8dc"
+  },
+  "tabBar": {
+    "custom": true,
+    "color": "#7a7168",
+    "selectedColor": "#12805c",
+    "backgroundColor": "#fffaf3",
+    "list": [
+      { "pagePath": "pages/today/today", "text": "今日" },
+      { "pagePath": "pages/schedule/schedule", "text": "排班" },
+      { "pagePath": "pages/shifts/shifts", "text": "班次" },
+      { "pagePath": "pages/settings/settings", "text": "设置" }
+    ]
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}
